@@ -9,6 +9,7 @@ This system is for shop owners and the big retail chains like D-mart , Big bazar
 This whole project will be updates in this week 
 all the details will be posted soon
 just 5 days to go 
+more 4 days to go and then it will be live
 
 
 # Smart-Inventory-Management-System-  
